@@ -8,3 +8,5 @@
 build.properties
 *.project
 *.classpath
+config.bat
+node_modules
